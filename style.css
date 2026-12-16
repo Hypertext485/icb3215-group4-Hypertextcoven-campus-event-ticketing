@@ -1,0 +1,434 @@
+
+/* ==========================================
+   HYPER TEXT COVEN
+   PREMIUM CAMPUS EVENT TICKETING WEBSITE
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --navy: #0b1830;
+    --navy-light: #142746;
+    --gold: #f5b942;
+    --gold-light: #ffd477;
+    --white: #ffffff;
+    --background: #f4f6fa;
+    --text: #25334a;
+    --muted: #68768a;
+    --border: #e4e9f0;
+    --success: #16834c;
+    --shadow: 0 10px 30px rgba(11, 24, 48, 0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* ================= HEADER ================= */
+
+header {
+    width: 100%;
+    background: var(--navy);
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: relative;
+    z-index: 10;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    color: var(--gold);
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+/* ================= HOMEPAGE HERO ================= */
+
+.hero {
+    min-height: 540px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 7%;
+
+    background:
+        linear-gradient(
+            rgba(5, 16, 35, 0.65),
+            rgba(5, 16, 35, 0.78)
+        ),
+        url('../images/campus-event.jpg');
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    max-width: 850px;
+    color: white;
+    animation: fadeIn 1s ease;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 60px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 32px;
+    color: #f1f3f7;
+}
+
+/* ================= BUTTONS ================= */
+
+.btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy);
+    text-decoration: none;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 30px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: var(--gold-light);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(245,185,66,0.25);
+}
+
+/* ================= ABOUT SECTION ================= */
+
+.about {
+    padding: 75px 7%;
+    text-align: center;
+    background: var(--background);
+}
+
+.about h2 {
+    color: var(--navy);
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 850px;
+    margin: 0 auto 20px;
+    color: var(--muted);
+    font-size: 16px;
+}
+
+/* ================= EVENTS PAGE ================= */
+
+.events-container {
+    width: 100%;
+    max-width: 1250px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(280px, 1fr)
+    );
+    gap: 28px;
+    text-align: left;
+}
+
+.event-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding-bottom: 20px;
+}
+
+.event-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(11,24,48,0.15);
+}
+
+.event-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.event-card h3 {
+    color: var(--navy);
+    font-size: 19px;
+    font-weight: 700;
+    margin: 12px 20px;
+}
+
+.event-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 8px 20px;
+}
+
+/* ================= SEARCH AND FILTER ================= */
+
+#eventSearch,
+#categoryFilter {
+    padding: 14px 17px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: white;
+    font-family: inherit;
+    font-size: 14px;
+    margin: 10px 5px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#eventSearch {
+    width: min(100%, 370px);
+}
+
+#eventSearch:focus,
+#categoryFilter:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(245,185,66,0.15);
+}
+
+/* ================= BOOKING FORM ================= */
+
+#bookingForm {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    text-align: left;
+}
+
+#bookingForm label {
+    display: block;
+    color: var(--navy);
+    font-weight: 600;
+    font-size: 14px;
+    margin: 18px 0 8px;
+}
+
+#bookingForm input,
+#bookingForm select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    background: #fff;
+}
+
+#bookingForm input:focus,
+#bookingForm select:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(245,185,66,0.15);
+}
+
+#bookingForm button {
+    margin-top: 25px;
+}
+
+/* ================= BOOKING MESSAGE ================= */
+
+#bookingMessage {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 8px;
+    color: var(--success);
+    font-weight: 600;
+    text-align: center;
+}
+
+/* ================= SAVED BOOKINGS ================= */
+
+#bookingsContainer {
+    max-width: 950px;
+    margin: 35px auto;
+    text-align: left;
+}
+
+#bookingsContainer .event-card {
+    padding: 22px;
+    margin-bottom: 20px;
+}
+
+#bookingsContainer .event-card h3 {
+    margin-left: 0;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+    margin-top: 50px;
+    border-top: 4px solid var(--gold);
+}
+
+footer p {
+    font-size: 13px;
+}
+
+/* ================= ANIMATIONS ================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= TABLETS ================= */
+
+@media (max-width: 900px) {
+
+    header {
+        padding: 18px 4%;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    .about {
+        padding: 55px 5%;
+    }
+
+    .events-container {
+        grid-template-columns: repeat(
+            auto-fit,
+            minmax(240px, 1fr)
+        );
+    }
+}
+
+/* ================= MOBILE PHONES ================= */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 12px;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 16px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 420px;
+        padding: 45px 20px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .about {
+        padding: 45px 20px;
+    }
+
+    .about h2 {
+        font-size: 25px;
+    }
+
+    .events-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 0 12px;
+    }
+
+    .event-image {
+        height: 210px;
+    }
+
+    #bookingForm {
+        margin: 25px 12px;
+        padding: 23px;
+    }
+
+    #bookingsContainer {
+        padding: 0 12px;
+    }
+
+    #eventSearch,
+    #categoryFilter {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
