@@ -1,0 +1,75 @@
+
+[
+    {
+        "id": 1,
+        "name": "Annual Cultural Festival",
+        "category": "Entertainment",
+        "date": "2027-02-15",
+        "time": "10:00 AM",
+        "venue": "University Main Grounds",
+        "price": 200,
+        "availableTickets": 100,
+        "image": "https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=900&q=80",
+        "description": "Celebrate culture, music, dance and diversity."
+    },
+    {
+        "id": 2,
+        "name": "Technology Innovation Summit",
+        "category": "Academic",
+        "date": "2027-02-20",
+        "time": "9:00 AM",
+        "venue": "Main Auditorium",
+        "price": 300,
+        "availableTickets": 80,
+        "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80",
+        "description": "Explore technology, innovation and digital solutions."
+    },
+    {
+        "id": 3,
+        "name": "Interfaculty Football Tournament",
+        "category": "Sports",
+        "date": "2027-03-05",
+        "time": "2:00 PM",
+        "venue": "University Sports Field",
+        "price": 100,
+        "availableTickets": 150,
+        "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=80",
+        "description": "Support your faculty in an exciting football competition."
+    },
+    {
+        "id": 4,
+        "name": "Career and Entrepreneurship Fair",
+        "category": "Career",
+        "date": "2027-03-12",
+        "time": "8:30 AM",
+        "venue": "University Conference Hall",
+        "price": 150,
+        "availableTickets": 120,
+        "image": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80",
+        "description": "Meet employers, entrepreneurs and career mentors."
+    },
+    {
+        "id": 5,
+        "name": "Campus Music Concert",
+        "category": "Entertainment",
+        "date": "2027-03-20",
+        "time": "5:00 PM",
+        "venue": "University Main Grounds",
+        "price": 250,
+        "availableTickets": 200,
+        "image": "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=900&q=80",
+        "description": "Enjoy live music, performances and entertainment from talented students."
+    },
+    {
+        "id": 6,
+        "name": "Science and Research Exhibition",
+        "category": "Academic",
+        "date": "2027-03-25",
+        "time": "9:00 AM",
+        "venue": "Science and Technology Block",
+        "price": 100,
+        "availableTickets": 100,
+        "image": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=80",
+        "description": "Discover innovative student projects, scientific research and creative solutions."
+    }
+]
