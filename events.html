@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Events | Hyper Text Coven</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            HYPER TEXT COVEN
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="bookings.html">My Bookings</a>
+        </nav>
+    </header>
+
+    <main class="about">
+        <h2>Upcoming Campus Events</h2>
+
+        <p>
+            Discover exciting events happening around campus.
+            Choose an event and book your ticket.
+        </p>
+     
+<input
+    type="text"
+    id="eventSearch"
+    placeholder="Search events by name or category..."
+>
+
+<select id="categoryFilter">
+    <option value="all">All Categories</option>
+    <option value="Entertainment">Entertainment</option>
+    <option value="Academic">Academic</option>
+    <option value="Sports">Sports</option>
+    <option value="Career">Career</option>
+</select>
+
+<div id="eventsContainer" class="events-container">
+    <p>Loading campus events...</p>
+</div>
+
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 Hyper Text Coven.
+            All Rights Reserved.
+        </p>
+    </footer>
+<script src="js/events.js"></script>
+</body>
+</html>

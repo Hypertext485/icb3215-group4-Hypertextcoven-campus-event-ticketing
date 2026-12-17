@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bookings | Hyper Text Coven</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            HYPER TEXT COVEN
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="bookings.html">My Bookings</a>
+        </nav>
+    </header>
+
+    
+<main class="about">
+    <h2>Book Your Campus Event Ticket</h2>
+
+    <p>
+        Complete the form below to reserve your ticket.
+    </p>
+
+    <form id="bookingForm">
+
+        <label for="studentName">Full Name *</label>
+        <input type="text" id="studentName" required>
+
+        <label for="studentEmail">Email Address *</label>
+        <input type="email" id="studentEmail" required>
+
+        <label for="selectedEvent">Select Event *</label>
+        <select id="selectedEvent" required>
+            <option value="">Choose an event</option>
+        </select>
+
+        <label for="ticketQuantity">Number of Tickets *</label>
+        <input
+            type="number"
+            id="ticketQuantity"
+            min="1"
+            value="1"
+            required
+        >
+
+        <button type="submit" class="btn">
+            Book Tickets
+        </button>
+
+    </form>
+
+    <div id="bookingMessage"></div>
+    <hr>
+
+<h2>My Saved Bookings</h2>
+
+<p>View the campus event tickets you have reserved.</p>
+
+<div id="bookingsContainer">
+    <p>Loading your bookings...</p>
+</div>
+
+</main>
+
+
+    <footer>
+        <p>
+            &copy; 2026 Hyper Text Coven.
+            All Rights Reserved.
+        </p>
+    </footer>
+<script src="js/bookings.js"></script>
+</body>
+</html>
