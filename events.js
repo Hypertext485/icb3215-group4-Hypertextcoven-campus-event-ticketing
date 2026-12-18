@@ -45,7 +45,7 @@ function displayEvents(events) {
 
 // FETCH EVENT DATA
 
-fetch("vents.json")
+fetch("events.json")
     .then(response => {
 
         if (!response.ok) {
