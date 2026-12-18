@@ -7,7 +7,7 @@ const bookingMessage = document.getElementById("bookingMessage");
 
 let availableEvents = [];
 
-fetch("data/events.json")
+fetch("events.json")
     .then(response => {
         if (!response.ok) {
             throw new Error("Unable to load events.");
